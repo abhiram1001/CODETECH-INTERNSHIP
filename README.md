@@ -1,0 +1,1 @@
+This repository contains four mini-projects in the field of Natural Language Processing (NLP), Speech Processing, and Computer Vision. Each project demonstrates the application of deep learning techniques to solve real-world problems such as generating text, summarizing documents, recognizing voice commands, and transferring artistic styles to images.
